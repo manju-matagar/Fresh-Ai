@@ -76,4 +76,14 @@ Fresh AI is a precision-engineered tool that empowers professionals to synchroni
 3. **AI Layer (Gemini)**: Processes raw text into structured JSON data using advanced NLP.
 
 ---
-Built with ❤️ using Google Gemini AI.
+🔗 GitHub Repository
+
+https://github.com/manju-matagar/Fresh-Ai
+
+👤 GitHub Username
+
+manju-matagar
+
+🎥 Demo Video
+
+https://drive.google.com/file/d/1PXRASPAxT5MJQ2tMe4_gvQmkPz8ImqK2/view?usp=drivesdk
